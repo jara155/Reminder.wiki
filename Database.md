@@ -10,4 +10,6 @@
 5. Find Mysql, click on the square and start button
 6. If all are green it working
 
-## Linux
+## Test if works
+1. Open your browser
+2. Go to localhost/phpmyadmin
