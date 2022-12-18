@@ -10,3 +10,5 @@
 4. Find it (cd)
 5. Run chmod +x Reminder.X.X -- Add permission to execute
 6. Run sh Reminder-X.X -- Runs binary file
+
+# After that setup [Database](Database)
